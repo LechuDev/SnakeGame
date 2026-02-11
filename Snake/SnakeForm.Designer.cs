@@ -19,8 +19,18 @@ namespace SnakeGame
                 ForeColor = Color.White,
                 Font = new Font("Segoe UI", 12)
             };
+            Label lblPauseHint = new Label()
+            {
+                Text = "ESC = Pausa",
+                Location = new Point(200, 410),
+                ForeColor = Color.LightGray,
+                Font = new Font("Segoe UI", 10, FontStyle.Italic)
+            };
 
             this.Controls.Add(lblScore);
+            this.Controls.Add(lblPauseHint);
+
+
         }
     }
 }
